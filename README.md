@@ -1,1 +1,1 @@
-# SISTEMA-MODULO-VI
+# trading_quant_system
